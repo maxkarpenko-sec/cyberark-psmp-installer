@@ -51,5 +51,5 @@ bash ./PSMPINST.sh collect
 ## Notes
 
 - Rocky Linux 9 is not on the PSMP support list; the script runs there only with `--force-os` (lab use).
-- Test in a lab before production. Provided as-is, without warranty.
+- Test in a lab before production. Provided as-is, without warranty. License: MIT, see [LICENSE](LICENSE).
 - Not affiliated with or endorsed by CyberArk.

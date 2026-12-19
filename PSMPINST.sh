@@ -5,7 +5,7 @@
 #  Author   : Max Karpenko
 #  Version  : 1.6.0 (2026-08-28)
 #  Targets  : RHEL 8, RHEL 9, Rocky Linux 8, SLES 15   (x86_64)
-#  License  : Provided "as-is", without warranty. Test before production use.
+#  License  : MIT. Provided "as-is", without warranty. Test before production use.
 #
 #  Purpose  : Interactive / unattended INSTALLATION, UPGRADE and REPAIR of the
 #             CyberArk PSM for SSH component from the official RPM package.
